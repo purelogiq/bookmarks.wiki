@@ -1,7 +1,8 @@
 [Cool Bash Scripts](https://github.com/bradchesney79/2015DebianJessieWebserverProject/blob/master/add-website.sh)  
 [Cache dynamic content with nginx](https://mattbrictson.com/nginx-reverse-proxy-cache)  
 [Load balancing with nginx](http://nginx.org/en/docs/http/load_balancing.html)  
-[Managing log files](https://www.linode.com/docs/uptime/logs/use-logrotate-to-manage-log-files/)
+[Managing log files](https://www.linode.com/docs/uptime/logs/use-logrotate-to-manage-log-files/)  
+[Tips for deploying](https://www.reddit.com/r/webdev/comments/4fh306/i_have_unlimited_cosmic_powers_sort_of/)  
 
 # Protecting from cname blackhats
 "Always have a canonical name for your website on your server config or .htaccess
