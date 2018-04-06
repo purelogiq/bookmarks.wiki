@@ -1,0 +1,1 @@
+Exclude files from git without commiting to .gitignore (https://hackernoon.com/exclude-files-from-git-without-committing-changes-to-gitignore-986fa712e78d)
